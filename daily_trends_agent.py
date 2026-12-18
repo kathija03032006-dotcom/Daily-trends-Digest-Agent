@@ -26,7 +26,6 @@ if not api_key:
 client = genai.Client(api_key=api_key)
 
 def run_daily_agent():
-
     topic = "Artificial Intelligence"
 
     print("Searching topic:", topic)
@@ -99,7 +98,7 @@ Keep the output professional.
 """
 
     response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
+        model="gemini-2.5-flash",
         contents=prompt
     )
 
